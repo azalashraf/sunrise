@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover Sunrise Enterprises' institutional furniture, chemistry and biology labs, computer labs, conference halls, podiums and language lab tables.">
+  <meta name="theme-color" content="#142a3b">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sunrise Enterprises | Institutional Solutions">
+  <meta property="og:description" content="Explore educational infrastructure and institutional furniture.">
+  <title>Sunrise Enterprises | Institutional Solutions</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="config/site-config.js"></script>
+  <script defer src="config/products-data.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header" id="home">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Sunrise Enterprises home">
+        <img
+          src="assets/images/logo/sunrise-logo.png"
+          alt="Sunrise Enterprises"
+          class="brand-logo"
+        >
+      </a>
+      <button class="menu" id="menu" aria-label="Open navigation" aria-controls="nav-links" aria-expanded="false">Menu</button>
+      <nav id="nav-links" class="nav-links" aria-label="Main navigation">
+        <a href="#catalogue">Catalogue</a><a href="#about">About</a><a href="#services">Services</a>
+        <a href="#projects" id="projects-nav" hidden>Projects</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="button primary nav-cta" href="#contact" data-inquiry>Get a quote <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-business>Educational Infrastructure &amp; Institutional Supplies</p>
+          <h1 id="hero-heading">Better spaces for better learning.</h1>
+          <p id="hero-description">Institutional infrastructure and furniture for schools and colleges.</p>
+          <div class="actions"><a class="button orange" href="#catalogue">Explore catalogue <span aria-hidden="true">↓</span></a><a class="button outline" href="#contact">Discuss requirements</a></div>
+        </div>
+        <div class="hero-visual" id="hero-visual">
+          <img id="hero-image" alt="" hidden>
+          <div class="hero-visual-copy"><strong>Built around education.</strong><span>Learning spaces · Institutional furniture</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap" id="catalogue">
+      <div class="section-heading">
+        <div><p class="eyebrow">Product catalogue</p><h2>Explore our range</h2></div>
+        <p>Find the right solution for your institution. Browse available photographs and inquire directly.</p>
+      </div>
+      <div class="controls">
+        <div class="filters" role="group" aria-label="Filter categories">
+          <button class="filter" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" data-filter="labs" aria-pressed="false">Labs</button>
+          <button class="filter" data-filter="spaces" aria-pressed="false">Spaces</button>
+          <button class="filter" data-filter="furniture" aria-pressed="false">Furniture</button>
+        </div>
+        <input id="search" type="search" placeholder="Search products…" aria-label="Search products">
+      </div>
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+      <div class="catalogue-grid" id="catalogue-grid"></div>
+      <p id="no-results" class="empty" hidden>No matching products. Try a different search.</p>
+    </section>
+    <section class="about section" id="about">
+      <div class="wrap split">
+        <div><p class="eyebrow">About us</p><h2>Supporting spaces where people learn.</h2></div>
+        <div><p>Sunrise Enterprises focuses on educational infrastructure and institutional furniture for schools, colleges and other learning environments. Explore our range of laboratory, presentation and learning-space solutions, and contact us to discuss your institution's requirements.</p><a class="text-link" href="#contact">Talk to us →</a></div>
+      </div>
+    </section>
+    <section class="section wrap" id="services">
+      <div class="section-heading"><div><p class="eyebrow">Our services</p><h2>Solutions for institutions</h2></div></div>
+      <div id="services-grid" class="service-grid"></div>
+    </section>
+    <section class="section wrap" id="projects" hidden>
+      <div class="section-heading"><div><p class="eyebrow">Portfolio</p><h2>Completed projects</h2></div></div>
+      <div id="projects-grid" class="service-grid"></div>
+    </section>
+    <section class="contact section" id="contact">
+      <div class="wrap">
+        <div class="section-heading"><div><p class="eyebrow">Contact us</p><h2>Let's discuss your requirements.</h2></div><p>Contact us for availability, product details and quotations.</p></div>
+        <div class="contact-grid">
+          <article><h3>Phone</h3><p data-contact="phoneDisplay"></p><a data-link="phone" class="text-link">Call us →</a></article>
+          <article><h3>WhatsApp</h3><p data-contact="whatsappDisplay"></p><a data-link="whatsapp" class="text-link">Start a chat →</a></article>
+          <article><h3>Email</h3><p data-contact="email"></p><a data-link="email" class="text-link">Send an email →</a></article>
+          <article><h3>Business address</h3><p data-contact="address"></p><a data-link="maps" class="text-link">Get directions →</a></article>
+        </div>
+        <iframe id="map" title="Sunrise Enterprises business location" loading="lazy" referrerpolicy="no-referrer" hidden></iframe>
+        <p id="contact-status" role="status"></p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><strong data-company>Sunrise Enterprises</strong><span>© <span id="year"></span> All rights reserved.</span><a href="#home">Back to top ↑</a></div></footer>
+  <dialog id="gallery" aria-labelledby="gallery-title">
+    <div class="dialog-header"><h2 id="gallery-title">Product photos</h2><button id="gallery-close" class="icon-button" aria-label="Close gallery">✕</button></div>
+    <div id="gallery-images" class="gallery-images"></div>
+    <div class="dialog-footer"><a id="gallery-inquiry" class="button primary" href="#contact">Inquire about this product</a></div>
+  </dialog>
+  <noscript><p class="empty">Please enable JavaScript to browse the product catalogue.</p></noscript>
+</body>
+</html>
